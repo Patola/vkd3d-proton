@@ -219,6 +219,10 @@
       "name" : "SpaceEngineers2.exe"
     },
     {
+      "applicationFeatures" : [ "ATTEMPTS_COMPLEX_MULTIVIEW" ],
+      "SteamAppID" : "2754090"
+    },
+    {
       "configEnable" : [ "CLEAR_TABLE_OFFSETS_ON_REBIND" ],
       "name" : "Resonance of Fate.exe"
     },
